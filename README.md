@@ -1,4 +1,10 @@
-# NetworkCalculus.org DNC (NCorg DNC)
+# NCorg DNC Performance Evaluation for ECRTS 2026 Conference
+
+This repository contains a snapshot (v3.0.0) of the NCorg DNC repository containing the code and results of the performance evaluation presented in the paper "Automated and Precise Determinstic NetCal Calculations from Models to Bounds" at ECRTS2026.
+The evaluation is to be found in the folder: src/main/java/org/networkcalculus/dnc/measurements. 
+
+
+## NetworkCalculus.org DNC (NCorg DNC)
 
 Deterministic Network Calculus is a methodology for worst-case modeling and analysis of communication networks. It
 enables to derive deterministic bounds on a server’s backlog as well as a flow’s end-to-end delay. Given a directed
