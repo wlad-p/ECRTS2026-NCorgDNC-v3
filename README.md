@@ -1,6 +1,6 @@
 # NCorg DNC Performance Evaluation for ECRTS 2026 Conference
 
-This repository contains a snapshot (v3.0.0) of the NCorg DNC repository containing the code and results of the performance evaluation presented in the paper "Automated and Precise Determinstic NetCal Calculations from Models to Bounds" at ECRTS2026.
+This repository is a snapshot (v3.0.0) of the NCorg DNC repository containing the code and results of the performance evaluation presented in the paper "Automated and Precise Determinstic NetCal Calculations from Models to Bounds" at ECRTS2026.
 The evaluation is to be found in the folder: src/main/java/org/networkcalculus/dnc/measurements. 
 
 
