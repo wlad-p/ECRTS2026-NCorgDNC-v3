@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: BackendTest
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.084 s <<< FAILURE! - in BackendTest
+testCurveIntersectionExtendValue  Time elapsed: 0.055 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at BackendTest.testCurveIntersectionExtendValue(BackendTest.java:421)
+
+testCurveIntersectionSameSlopeSameBurst  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at BackendTest.testCurveIntersectionSameSlopeSameBurst(BackendTest.java:448)
+
+testCurveIntersectionSameSlopeSameBurstComplex  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at BackendTest.testCurveIntersectionSameSlopeSameBurstComplex(BackendTest.java:470)
+
+testCurveGetFirstIntersectionComplex  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at BackendTest.testCurveGetFirstIntersectionComplex(BackendTest.java:403)
+

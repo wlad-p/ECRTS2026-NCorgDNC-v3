@@ -1,0 +1,12 @@
+BackendTest.class
+org/networkcalculus/dnc/backend/CurveIntersectionExperiment.class
+org/networkcalculus/dnc/backend/CurveTest.class
+BackendTestPlot.class
+org/networkcalculus/dnc/utils/CurveFunctionsUtilsTest.class
+org/networkcalculus/dnc/backend/CurveIntersectionExperimentSuite.class
+org/networkcalculus/dnc/backend/SequenceTest.class
+org/networkcalculus/dnc/backend/SegmentTest.class
+org/networkcalculus/dnc/adapter/CurveBoundsUtilsTest.class
+org/networkcalculus/dnc/backend/CurveIntersectionExperimentSuite$ExperimentSuiteConfig.class
+org/networkcalculus/dnc/backend/CurveUtilsTest.class
+org/networkcalculus/dnc/utils/MinPlusUtilsTest.class
